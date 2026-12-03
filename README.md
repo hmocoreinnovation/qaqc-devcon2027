@@ -1,14 +1,17 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo_core_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/logo_core_light.png">
-    <img alt="Grupo Hermosillo — Core Innovation" src="docs/assets/logo_core_light.png" height="64">
+    <source media="(prefers-color-scheme: dark)" srcset="src/assets/logo_core_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="src/assets/logo_core_light.png">
+    <img alt="Grupo Hermosillo — Core Innovation" src="src/assets/logo_core_light.png" height="64">
   </picture>
 
-  # AI Plan Scan — Vector PDF Architectural Revision Comparator
+  <h1>AI Plan Scan — Vector PDF Architectural Revision Comparator</h1>
 
-> **QA/QC DevCon 2027 Demo Suite · Ecosistema Core Innovation (Grupo Hermosillo)**  
-> Repository: [https://github.com/hmocoreinnovation/qaqc-devcon2027](https://github.com/hmocoreinnovation/qaqc-devcon2027)
+  <p>
+    <strong>QA/QC DevCon 2027 Demo Suite · Ecosistema Core Innovation (Grupo Hermosillo)</strong><br>
+    Repository: <a href="https://github.com/hmocoreinnovation/qaqc-devcon2027">https://github.com/hmocoreinnovation/qaqc-devcon2027</a>
+  </p>
+</div>
 
 **AI Plan Scan** is a lightweight, privacy-first architectural QA/QC tool and Python library that compares **two revisions of a vector CAD/BIM PDF blueprint**, isolates geometric linework and text differences into spatial clusters, renders **300 DPI Red/Green visual diff overlays**, and generates a **self-contained Interactive HTML Blueprint Comparison Dashboard**—optionally enriched with semantic architectural review via a **100% local Vision-Language Model (Ollama)** or the **Google Gemini API**.
 
