@@ -1,4 +1,11 @@
-# AI Plan Scan — Vector PDF Architectural Revision Comparator
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo_core_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/logo_core_light.png">
+    <img alt="Grupo Hermosillo — Core Innovation" src="docs/assets/logo_core_light.png" height="64">
+  </picture>
+
+  # AI Plan Scan — Vector PDF Architectural Revision Comparator
 
 > **QA/QC DevCon 2027 Demo Suite · Ecosistema Core Innovation (Grupo Hermosillo)**  
 > Repository: [https://github.com/hmocoreinnovation/qaqc-devcon2027](https://github.com/hmocoreinnovation/qaqc-devcon2027)
