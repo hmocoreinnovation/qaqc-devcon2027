@@ -1,0 +1,36 @@
+# Confidential / user-provided architectural PDFs (never commit!)
+PDF Ref/
+uploads/
+workspace_runs/
+*.pdf
+*.PDF
+
+# Allow ONLY the 100% synthetic NDA-free demo blueprints in samples/
+!samples/*.pdf
+
+# Generated crops, diff metadata, and revision reports
+output/
+
+# Environment variables & API keys
+.env
+.env.*
+!.env.example
+
+# Standard Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments & caches
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
