@@ -299,11 +299,15 @@ qaqc-devcon2027/
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/hmocoreinnovation/revitmcp-devcon2027"><img src="docs/media/readme/related-revitmcp.jpg" alt="Revit MCP — BIM Model Health & Template Compliance Tool" width="100%"></a><br><b><a href="https://github.com/hmocoreinnovation/revitmcp-devcon2027">Revit MCP — BIM Model Health & Template Compliance Tool</a></b><br><sub><a href="https://github.com/hmocoreinnovation/revitmcp-devcon2027">Code on GitHub</a></sub></td>
-<td width="50%" valign="top"><a href="https://formaspatialgraph-devcon2027.pages.dev"><img src="docs/media/readme/related-formasptialgraph.jpg" alt="Spot Red Flags in Autodesk Forma with 2D and 3D Activity Embeddings" width="100%"></a><br><b><a href="https://formaspatialgraph-devcon2027.pages.dev">Spot Red Flags in Autodesk Forma with 2D and 3D Activity Embeddings</a></b><br><sub><a href="https://github.com/hmocoreinnovation/formasptialgraph-devcon2027">Code on GitHub</a></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/hmocoreinnovation/formamcp-devcon2027"><img src="docs/media/readme/related-formamcp.jpg" alt="Implementing an MCP for Autodesk FORMA: Automating users’ requests in seconds." width="100%"></a><br><b><a href="https://github.com/hmocoreinnovation/formamcp-devcon2027">Implementing an MCP for Autodesk FORMA: Automating users’ requests in seconds.</a></b><br><sub><a href="https://github.com/hmocoreinnovation/formamcp-devcon2027">Code on GitHub</a></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://formaspatialgraph-devcon2027.pages.dev"><img src="docs/media/readme/related-formasptialgraph.jpg" alt="Spot Red Flags in Autodesk Forma with 2D and 3D Activity Embeddings" width="100%"></a><br><b><a href="https://formaspatialgraph-devcon2027.pages.dev">Spot Red Flags in Autodesk Forma with 2D and 3D Activity Embeddings</a></b><br><sub><a href="https://github.com/hmocoreinnovation/formasptialgraph-devcon2027">Code on GitHub</a></sub></td>
 <td width="50%" valign="top"><a href="https://immersiveviewer-devcon2027.pages.dev"><img src="docs/media/readme/related-immersiveviewer.jpg" alt="Immersive Viewer: Create Forma Issues Inside Unreal Engine with the Model Coordination API" width="100%"></a><br><b><a href="https://immersiveviewer-devcon2027.pages.dev">Immersive Viewer: Create Forma Issues Inside Unreal Engine with the Model Coordination API</a></b><br><sub><a href="https://github.com/hmocoreinnovation/immersiveviewer-devcon2027">Code on GitHub</a></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://formasequence-devcon2027.pages.dev"><img src="docs/media/readme/related-formasequence.jpg" alt="Forma Sequence: Build Your Construction Sequence in Revit. Play It Back with APS." width="100%"></a><br><b><a href="https://formasequence-devcon2027.pages.dev">Forma Sequence: Build Your Construction Sequence in Revit. Play It Back with APS.</a></b><br><sub><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027">Code on GitHub</a></sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
